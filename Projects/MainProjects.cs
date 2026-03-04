@@ -7,7 +7,7 @@ public static class YahtzeeProject
     public static void Entry(string[] args = null)
     {      
         Console.WriteLine("YAHTZEE SIMULATION (Advanced functional patterns)");
-        YahzeeGame.RunSimulation();
+        YahtzeeGame.RunSimulation();
     }
 }
 
