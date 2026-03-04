@@ -84,7 +84,7 @@ Implement a functional Yahtzee round simulation that demonstrates functional pro
 ### Technical Requirements
 
 #### Use Existing Infrastructure
-- Leverage the existing `YahzeeCup`, `CupOfDice`, and `Player` classes
+- Leverage the existing `YahtzeeCup`, `CupOfDice`, and `Player` classes
 - Utilize monadic extensions from the `Extensions` folder:
   - `Tap` for side effects (logging/printing)
   - `Map` for transformations
@@ -110,9 +110,9 @@ Implement a functional Yahtzee round simulation that demonstrates functional pro
 public static void RunYahtzeeSimulation()
 {
     var players = ImmutableList.Create(
-        new Player("Alice", new YahzeeCup()),
-        new Player("Bob", new YahzeeCup()),
-        new Player("Charlie", new YahzeeCup())
+        new Player("Alice", new YahtzeeCup()),
+        new Player("Bob", new YahtzeeCup()),
+        new Player("Charlie", new YahtzeeCup())
     );
     
     var initialGameState = new GameState(players, new ScoreCard());
@@ -163,7 +163,7 @@ var bestCombination = possibleCombinations
 ## Deliverables
 
 ### G-Grade Level
-- Complete implementation in the `YahzeeGame.RunSimulation()` method
+- Complete implementation in the `YahtzeeGame.RunSimulation()` method
 - Working 13-round Yahtzee simulation with all basic features
 - Proper scorecard implementation with all categories
 - Clean, functional code demonstrating mastery of the patterns
