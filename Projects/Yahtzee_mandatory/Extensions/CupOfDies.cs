@@ -17,7 +17,7 @@ public static class CupOfDiceExtensions
         return cup with { dice = rolledDies };
     }
 
-    public static YahzeeCup ShakeAndRoll(this YahzeeCup cup)
+    public static YahtzeeCup ShakeAndRoll(this YahtzeeCup cup)
     {
         if (cup.dice.Count <= 0) return cup;
 
